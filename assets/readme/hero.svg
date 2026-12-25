@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">文章转 Instagram Carousel</title>
+  <desc id="desc">文章里标记的句子连到五张图卡，每张图卡都有原文依据</desc>
+  <defs><clipPath id="frame"><rect width="1200" height="440" rx="28"/></clipPath></defs>
+  <g clip-path="url(#frame)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <rect x="0" y="0" width="1200" height="440" rx="0" fill="#eceee9"/>
+    <text x="56" y="104" font-size="60" font-weight="800" fill="#193c35">文章转 Carousel</text>
+    <text x="58" y="156" font-size="26" font-weight="500" fill="#3f5a53">每张图卡都对得回原文</text>
+    <rect x="684" y="0" width="468" height="166" rx="0" fill="#fffdf7"/>
+    <path d="M712 34h330" stroke="#c9cfc8" stroke-width="9" stroke-linecap="round"/>
+    <rect x="706" y="54" width="324" height="38" rx="0" fill="#f8d9ae"/>
+    <text x="712" y="81" font-size="24" font-weight="600" fill="#1f2b28">交接工作前，先写清楚下一步</text>
+    <rect x="706" y="102" width="276" height="38" rx="0" fill="#f8d9ae"/>
+    <text x="712" y="129" font-size="24" font-weight="600" fill="#1f2b28">再写上负责人和检查时间</text>
+    <path d="M706 73H640V174H156V208M706 121H664V191H378V208M600 191V208" fill="none" stroke="#ad6236" stroke-width="4"/>
+    <rect x="56" y="208" width="200" height="200" rx="0" fill="#193c35"/>
+    <text x="76" y="276" font-size="30" font-weight="800" fill="#fffdf7">交接时，</text>
+    <text x="76" y="314" font-size="30" font-weight="800" fill="#fffdf7">写清下一步</text>
+    <text x="236" y="390" font-size="18" font-weight="600" fill="#fffdf7" text-anchor="end">1 / 5</text>
+    <rect x="76" y="382" width="17" height="5" rx="0" fill="#f8bc78"/>
+    <rect x="97" y="382" width="17" height="5" rx="0" fill="#5f7a73"/>
+    <rect x="118" y="382" width="17" height="5" rx="0" fill="#5f7a73"/>
+    <rect x="139" y="382" width="17" height="5" rx="0" fill="#5f7a73"/>
+    <rect x="160" y="382" width="17" height="5" rx="0" fill="#5f7a73"/>
+    <rect x="278" y="208" width="200" height="200" rx="0" fill="#fffdf7"/>
+    <text x="298" y="276" font-size="30" font-weight="800" fill="#1f2b28">写上</text>
+    <text x="298" y="314" font-size="30" font-weight="800" fill="#1f2b28">负责人</text>
+    <text x="458" y="390" font-size="18" font-weight="600" fill="#1f2b28" text-anchor="end">2 / 5</text>
+    <rect x="298" y="382" width="17" height="5" rx="0" fill="#d5d8d2"/>
+    <rect x="319" y="382" width="17" height="5" rx="0" fill="#ad6236"/>
+    <rect x="340" y="382" width="17" height="5" rx="0" fill="#d5d8d2"/>
+    <rect x="361" y="382" width="17" height="5" rx="0" fill="#d5d8d2"/>
+    <rect x="382" y="382" width="17" height="5" rx="0" fill="#d5d8d2"/>
+    <rect x="500" y="208" width="200" height="200" rx="0" fill="#fffdf7"/>
+    <text x="520" y="276" font-size="30" font-weight="800" fill="#1f2b28">约好</text>
+    <text x="520" y="314" font-size="30" font-weight="800" fill="#1f2b28">检查时间</text>
+    <text x="680" y="390" font-size="18" font-weight="600" fill="#1f2b28" text-anchor="end">3 / 5</text>
+    <rect x="520" y="382" width="17" height="5" rx="0" fill="#d5d8d2"/>
+    <rect x="541" y="382" width="17" height="5" rx="0" fill="#d5d8d2"/>
+    <rect x="562" y="382" width="17" height="5" rx="0" fill="#ad6236"/>
+    <rect x="583" y="382" width="17" height="5" rx="0" fill="#d5d8d2"/>
+    <rect x="604" y="382" width="17" height="5" rx="0" fill="#d5d8d2"/>
+    <rect x="722" y="208" width="200" height="200" rx="0" fill="#fffdf7"/>
+    <text x="742" y="276" font-size="30" font-weight="800" fill="#1f2b28">附上</text>
+    <text x="742" y="314" font-size="30" font-weight="800" fill="#1f2b28">最新版</text>
+    <text x="902" y="390" font-size="18" font-weight="600" fill="#1f2b28" text-anchor="end">4 / 5</text>
+    <rect x="742" y="382" width="17" height="5" rx="0" fill="#d5d8d2"/>
+    <rect x="763" y="382" width="17" height="5" rx="0" fill="#d5d8d2"/>
+    <rect x="784" y="382" width="17" height="5" rx="0" fill="#d5d8d2"/>
+    <rect x="805" y="382" width="17" height="5" rx="0" fill="#ad6236"/>
+    <rect x="826" y="382" width="17" height="5" rx="0" fill="#d5d8d2"/>
+    <rect x="944" y="208" width="200" height="200" rx="0" fill="#193c35"/>
+    <text x="964" y="276" font-size="30" font-weight="800" fill="#fffdf7">请对方</text>
+    <text x="964" y="314" font-size="30" font-weight="800" fill="#fffdf7">复述一次</text>
+    <text x="1124" y="390" font-size="18" font-weight="600" fill="#fffdf7" text-anchor="end">5 / 5</text>
+    <rect x="964" y="382" width="17" height="5" rx="0" fill="#5f7a73"/>
+    <rect x="985" y="382" width="17" height="5" rx="0" fill="#5f7a73"/>
+    <rect x="1006" y="382" width="17" height="5" rx="0" fill="#5f7a73"/>
+    <rect x="1027" y="382" width="17" height="5" rx="0" fill="#5f7a73"/>
+    <rect x="1048" y="382" width="17" height="5" rx="0" fill="#f8bc78"/>
+  </g>
+</svg>
